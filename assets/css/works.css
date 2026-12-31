@@ -69,14 +69,14 @@
   letter-spacing:.11em; line-height:1.8;
 }
 
-/* Karan Products だけ写真が暗いので、白文字のまま残す */
-.work-card[href*="karan"]::before{
+/* 写真が暗い3作品（Karan・Wooden Bridge・Recycle Station）は白文字 */
+.work-card:is([href*="karan"],[href*="wooden-bridge"],[href*="recycle-station"])::before{
   background:linear-gradient(180deg, rgba(25,45,44,.5), rgba(25,45,44,0));
 }
-.work-card[href*="karan"] .work-cap,
-.work-card[href*="karan"] .work-cap .work-title,
-.work-card[href*="karan"] .work-cap .work-en,
-.work-card[href*="karan"] .work-cap .work-meta{
+.work-card:is([href*="karan"],[href*="wooden-bridge"],[href*="recycle-station"]) .work-cap,
+.work-card:is([href*="karan"],[href*="wooden-bridge"],[href*="recycle-station"]) .work-cap .work-title,
+.work-card:is([href*="karan"],[href*="wooden-bridge"],[href*="recycle-station"]) .work-cap .work-en,
+.work-card:is([href*="karan"],[href*="wooden-bridge"],[href*="recycle-station"]) .work-cap .work-meta{
   color:#fff;
   text-shadow:0 1px 16px rgba(0,0,0,.34);
 }
@@ -112,7 +112,7 @@
   color:#456D6C;
   font-family:"Noto Sans JP","Yu Gothic",sans-serif;
 }
-.work-card[href*="karan"] .work-cap .work-kind{ color:rgba(255,255,255,.82); }
+.work-card:is([href*="karan"],[href*="wooden-bridge"],[href*="recycle-station"]) .work-cap .work-kind{ color:rgba(255,255,255,.82); }
 
 /* ==========================================================
    1作品＝1画面＋吸着は、パソコンだけ（2026-09-11 オーナー指示）
