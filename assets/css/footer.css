@@ -4,8 +4,8 @@
    ========================================================== */
 .yfoot{background:#F1F7F2;color:#456D6C;border-top:1px solid #C9DAD7;padding:70px 0 38px;
   font-size:.85rem;line-height:2;letter-spacing:.03em;text-align:left}
-.yfoot-inner{max-width:1080px;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem)}
-.yfoot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:44px;margin-bottom:46px}
+.yfoot-inner{width:100%;box-sizing:border-box;max-width:1080px;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem)}
+.yfoot-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:44px;margin-bottom:46px}
 .yfoot h4{font-size:1.05rem;font-weight:400;letter-spacing:.12em;
   color:#314E4D;margin:0 0 16px;font-style:normal}
 .yfoot p{margin:0}
