@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ご依頼と費用 ｜ ユエンデザインスタジオ</title>
-<meta name="description" content="ユエンデザインスタジオの設計デザイン費と、初回ご提案パッケージ（70,000円・ご契約時は全額を設計料から差し引き）のご案内。まずは30分、話してみることから。">
+<meta name="description" content="ユエンデザインスタジオの設計デザイン費と、初回ご提案パッケージ（100,000円・ご契約時は全額を設計デザイン料から差し引き）のご案内。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- ★ 筑紫ゴシックのWebフォント（Adobe Fonts）を使う場合は、ここに kit の1行を貼ってください -->
@@ -38,7 +38,7 @@
   nav ul{display:flex;gap:28px;list-style:none;font-size:.76rem;letter-spacing:.16em;align-items:center}
   nav a{color:var(--ink-soft);transition:color .4s} nav a:hover{color:var(--ink)}
 
-  .top{padding:96px 0 70px}
+  .top{padding-top:96px;padding-bottom:70px}
   .top h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.6;margin:18px 0 22px}
   .top p.lead{max-width:38em;color:var(--ink-soft)}
 
@@ -68,15 +68,6 @@
   .card .big{font-family:var(--font);font-size:1.9rem;margin:10px 0 6px}
   .card p{font-size:.87rem;color:var(--ink-soft);line-height:1.9}
 
-  /* 流れ */
-  .flow{counter-reset:s;display:grid;gap:0}
-  .flow div{display:grid;grid-template-columns:46px 1fr;gap:20px;padding:20px 0;
-    border-bottom:1px solid var(--line)}
-  .flow div::before{counter-increment:s;content:counter(s,decimal-leading-zero);
-    font-family:var(--font);font-size:1.2rem;color:var(--accent-ink)}
-  .flow h4{font-size:1rem;margin-bottom:3px}
-  .flow p{font-size:.87rem;color:var(--ink-soft)}
-
   .notes{margin-top:30px;font-size:.83rem;color:var(--ink-soft);line-height:2.1}
   .notes li{list-style:none;padding-left:1.2em;text-indent:-1.2em}
 
@@ -91,31 +82,30 @@
     border-top:1px solid #3a352f}
   .foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px}
   footer h4{font-family:var(--font);letter-spacing:.12em;font-size:1.05rem;margin-bottom:16px}
-  footer ul{list-style:none} footer li{margin-bottom:10px;color:#4F7D7C}
+  footer ul{list-style:none} footer li{margin-bottom:10px;color:#456D6C}
   footer a:hover{color:var(--accent)}
   /* Follow はアイコンを横並びに（2026-09-09） */
   .sns-row{display:flex;align-items:center;gap:22px;margin-top:2px}
-  .sns-row a{color:#4F7D7C;transition:color .3s;line-height:0}
+  .sns-row a{color:#456D6C;transition:color .3s;line-height:0}
   .sns-row a:hover{color:var(--paper)}
   .sns-row svg{display:block}
   .copy{margin-top:38px;color:#6E675E;font-size:.76rem}
 
   @media(max-width:1024px){
-    .top{padding:80px 0 60px}
+    .top{padding-top:80px;padding-bottom:60px}
     .pack{padding:38px 34px;gap:34px}
   }
   @media(max-width:860px){
     .pack{grid-template-columns:1fr;padding:32px 26px;gap:28px}
-    .top{padding:70px 0 50px}
+    .top{padding-top:70px;padding-bottom:50px}
     nav ul{gap:20px;font-size:.72rem}
   }
   @media(max-width:640px){
     header{padding:14px 20px}
     nav ul{gap:14px;font-size:.68rem;letter-spacing:.1em}
-    .top{padding:56px 0 40px}
+    .top{padding-top:56px;padding-bottom:40px}
     .pack{padding:24px 20px}
     .rate{grid-template-columns:1fr;gap:16px}
-    .flow div{grid-template-columns:34px 1fr;gap:14px;padding:16px 0}
     .foot-grid{grid-template-columns:1fr;gap:26px}
   }
   @media(max-width:420px){
@@ -126,7 +116,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ユエンデザインスタジオ">
 <meta property="og:title" content="ご依頼と費用 ｜ ユエンデザインスタジオ">
-<meta property="og:description" content="はじめてのご相談から、模型とCGを含む提案まで。設計デザインの費用のご案内。">
+<meta property="og:description" content="初回のご提案と、設計デザイン・デザイン監理の費用のご案内。">
 <meta property="og:url" content="https://yuendesignstudio.github.io/yu-en/fee.html">
 <meta property="og:image" content="https://yuendesignstudio.github.io/yu-en/images/brand/ogp.png">
 <meta property="og:locale" content="ja_JP">
@@ -162,8 +152,8 @@
   <div class="label">Fee</div>
   <h1>ご依頼と費用について</h1>
   <p class="lead">
-    はじめてのご相談から、かたちのあるご提案までを一式でお受けしています。
-    図面だけでなく模型とCGまでお出しするのは、平面図だけでは伝わらないことがあるからです。
+    はじめてのご提案は、コンセプトと平面プランの図面でお出ししています。
+    その先の設計デザインとデザイン監理の費用も、あわせてご案内します。
   </p>
 </div>
 
@@ -174,27 +164,24 @@
 
     <div class="pack">
       <div>
-        <h3>ご提案・図面・お見積り・模型・CG を一式で</h3>
+        <h3>ご提案と図面を一式で</h3>
         <ul>
-          <li><span>ご提案（ヒアリング・コンセプト・ゾーニング）</span><span class="n">16,000円</span></li>
-          <li><span>図面（平面プラン図 2枚）</span><span class="n">20,000円</span></li>
-          <li><span>概算お見積り</span><span class="n">10,000円</span></li>
-          <li><span>検討模型 1点（縮尺1/50程度）</span><span class="n">20,000円</span></li>
-          <li><span>内観CG 1点</span><span class="n">4,000円</span></li>
+          <li><span>ご提案</span><span class="n">聞きとり・コンセプト・ゾーニング</span></li>
+          <li><span>図面</span><span class="n">平面プラン図 2枚</span></li>
         </ul>
         <p style="margin-top:22px;font-size:.87rem;color:var(--ink-soft)">
           含むもの：現地確認1回／ヒアリング（オンライン可）／ご提案のご説明1回／軽微な修正1回まで／成果物のお渡し<br>
-          含まないもの：実測調査・既存図面のCAD化／構造・設備の詳細検討／確認申請などの手続き／複数案の並行提案
+          含まないもの：概算お見積り・模型・CG／実測調査・既存図面のCAD化／構造・設備の詳細検討／確認申請などの手続き／複数案の並行提案
         </p>
       </div>
 
       <div class="price">
         <div class="label" style="font-size:.72rem">Total</div>
-        <div class="num">70,000<span style="font-size:1.1rem">円</span></div>
+        <div class="num">100,000<span style="font-size:1.1rem">円</span></div>
         <div class="tax">税込・一式</div>
         <div class="back">
           <b>ご契約いただいた場合、全額お返しします。</b><br>
-          正式に設計デザイン・デザイン監理業務をご依頼いただいた場合、この費用は全額を設計料の総額から差し引きます。実質のご負担は0円です。<br>
+          正式に設計デザイン・デザイン監理業務をご依頼いただいた場合、この費用は全額を設計デザイン料の総額から差し引きます。実質のご負担は0円です。<br>
           <span style="color:var(--ink-soft)">充当の期限は設けておりません。</span>
         </div>
       </div>
@@ -208,14 +195,14 @@
     <p class="sub">調査から監理まで、業務のすべてを含みます。</p>
     <div class="rate">
       <div class="card">
-        <h4>標準の考え方</h4>
-        <div class="big">工事費の 20<span style="font-size:1rem">%</span></div>
-        <p>調査・提案・基本デザイン・実施デザイン・工事見積調整・デザイン監理をすべて含みます。</p>
+        <h4>住まいの改修</h4>
+        <div class="big">工事費の 18<span style="font-size:1rem">%</span></div>
+        <p>最低額は200万円です。調査・提案・基本デザイン・実施デザイン・工事見積調整・デザイン監理をすべて含みます。</p>
       </div>
       <div class="card">
         <h4>小規模な改修</h4>
-        <div class="big">40〜60<span style="font-size:1rem">万円〜</span></div>
-        <p>一室の改修や部分的な模様替えなど。規模が小さいほど料率では見合わないため、最低額を設けています。</p>
+        <div class="big">80<span style="font-size:1rem">万円〜</span></div>
+        <p>水まわりだけ、一室だけの改修です。考え方は同じく工事費の18%で、最低額を80万円としています。</p>
       </div>
       <div class="card">
         <h4>お支払い</h4>
@@ -226,31 +213,17 @@
     <ul class="notes">
       <li>※ 成果図面：平面図／天井伏せ図／電気配線図／内装撤去工事前 既存図／内装撤去工事後 既存図／各室 展開図／仕上表／簡易パース の8種。</li>
       <li>※ 工事費・デザイン工程に増減があった場合は、別途再精算とさせていただきます。</li>
+      <li>※ 工事費は、工務店との工事請負の額（税別）をもとにします。</li>
       <li>※ 建物の規模やご要望により変わります。まずはご相談ください。</li>
     </ul>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <h2>ご相談から着工までの流れ</h2>
-    <p class="sub">はじめての方も、迷ったところで止めていただいて大丈夫です。</p>
-    <div class="flow">
-      <div><div><h4>まず30分、話してみる</h4><p>オンラインでも構いません。お困りごとと、やりたいことを伺います。費用はいただきません。</p></div></div>
-      <div><div><h4>現地を見せていただく</h4><p>実際の場所に立って、寸法と気配を確かめます。</p></div></div>
-      <div><div><h4>初回ご提案（70,000円）</h4><p>コンセプト・平面プラン2枚・概算お見積り・検討模型・内観CGを一式でお出しします。</p></div></div>
-      <div><div><h4>設計のご契約</h4><p>ご納得いただけましたら、着手金をご請求のうえ基本デザインに入ります。初回ご提案の費用は全額差し引きます。</p></div></div>
-      <div><div><h4>基本デザイン → 実施デザイン</h4><p>プランを固め、図面8種を作成します。この間に工事のお見積りを調整します。</p></div></div>
-      <div><div><h4>着工・デザイン監理</h4><p>現場に通い、色を決め、図面と実物を照らし合わせます。引き渡しまでご一緒します。</p></div></div>
-    </div>
-  </div>
-</section>
-
 <div class="cta">
   <div class="wrap">
-    <h2>まず30分、話してみませんか</h2>
-    <p>相談の段階で費用はいただきません。まだ何も決まっていなくて大丈夫です。</p>
-    <a href="studio.html#contact">お問い合わせ</a>
+    <h2>気になる方は、<span style="display:inline-block">メールでお問い合わせください</span></h2>
+    <p>まだ何も決まっていなくて大丈夫です。数日以内にご返信いたします。</p>
+    <a href="contact.html">お問い合わせ</a>
   </div>
 </div>
 
@@ -273,7 +246,6 @@
         <div class="yfoot-sns">
           <a href="https://note.com/orehokkyo" target="_blank" rel="noopener" aria-label="note" title="note"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22" aria-hidden="true"><path d="M17.5 0h-11C5.1 0 4 1.1 4 2.4v19.2C4 22.9 5.1 24 6.5 24h11c1.4 0 2.5-1.1 2.5-2.4V2.4C20 1.1 18.9 0 17.5 0zM7 6h10v1.5H7V6zm0 3.5h10V11H7V9.5zm0 3.5h7v1.5H7V13z"/></svg></a>
           <a href="https://www.instagram.com/yuen_designstudio/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8 0 3.2 0 3.6-.1 4.8-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1-3.2 0-3.6 0-4.8-.1-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12c0-3.2 0-3.6.1-4.8C2.4 3.9 4 2.3 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0-2.2C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12c0 3.3 0 3.7.1 4.9.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24c3.3 0 3.7 0 4.9-.1 4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9 0-3.3 0-3.7-.1-4.9C23.7 2.7 21.3.3 16.9.1 15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4A6.2 6.2 0 0 0 12 5.8zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a>
-          <a href="#" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg></a>
         </div>
       </div>
     </div>

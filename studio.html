@@ -46,7 +46,7 @@
   .hero-bg::after{content:"";position:absolute;inset:0;
     background:linear-gradient(180deg,rgba(241,247,242,.5),var(--paper) 82%)}
   .hero .wrap{position:relative;z-index:2;width:100%;padding-top:56px;padding-bottom:80px;
-    display:grid;grid-template-columns:1.05fr .8fr;gap:56px;align-items:center}
+    display:block}
   .hero .label{margin-bottom:32px}
   .hero h1{font-size:clamp(1.7rem,4.4vw,3.05rem);font-weight:300;line-height:1.7;letter-spacing:.05em}
   /* 2行で止める（10文字が折れないように） */
@@ -106,6 +106,17 @@
   .works .st{display:inline-block;margin-top:12px;font-size:.7rem;letter-spacing:.14em;
     color:var(--ink-soft);border:1px solid var(--line);border-radius:20px;padding:5px 13px}
 
+  /* 作品は1点だけ載せる（2026-12-31 本人）。左に写真、右に文 */
+  .works .list{grid-template-columns:1fr}
+  .works .item{display:grid;grid-template-columns:1.5fr 1fr;column-gap:44px;align-content:center}
+  .works .plate{grid-row:1 / span 2}
+  .works .names{margin-top:0;align-self:end}
+  .works .st{justify-self:start;align-self:start}
+  @media(max-width:860px){
+    .works .item{display:block}
+    .works .names{margin-top:18px}
+  }
+
   /* practice */
   .practice{background:var(--paper-2)}
   .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:52px 64px}
@@ -123,7 +134,7 @@
   .profile .pcols{display:block}
   .phead{margin-bottom:38px}
   /* 左＝略歴／右＝写真。受賞はこの下に全幅で置く */
-  .pgrid2{display:grid;grid-template-columns:1fr 232px;gap:48px;align-items:start}
+  .pgrid2{display:grid;grid-template-columns:1fr;gap:48px;align-items:start}
   .pphoto{margin:0}
   .pphoto img{width:100%;aspect-ratio:3/4;object-fit:cover;
     background:var(--paper-2);border:1px solid var(--line)}
@@ -172,16 +183,16 @@
   footer{background:var(--ink);color:var(--paper);padding:70px 0 38px;font-size:.85rem}
   .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:44px;margin-bottom:46px}
   footer h4{font-family:var(--font);letter-spacing:.12em;font-size:1.05rem;margin-bottom:16px}
-  footer ul{list-style:none} footer li{margin-bottom:10px;color:#4F7D7C}
+  footer ul{list-style:none} footer li{margin-bottom:10px;color:#456D6C}
   footer a:hover{color:var(--accent)}
   .brands a{display:block;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12)}
-  .brands strong{font-weight:400}.brands .sub{font-size:.72rem;color:#4F7D7C;display:block}
+  .brands strong{font-weight:400}.brands .sub{font-size:.72rem;color:#456D6C;display:block}
   /* Follow はアイコンを横並びに（2026-09-09） */
   .sns-row{display:flex;align-items:center;gap:22px;margin-top:2px}
-  .sns-row a{color:#4F7D7C;transition:color .3s;line-height:0}
+  .sns-row a{color:#456D6C;transition:color .3s;line-height:0}
   .sns-row a:hover{color:var(--paper)}
   .sns-row svg{display:block}
-  .copy{text-align:center;color:#4F7D7C;font-size:.72rem;padding-top:26px;
+  .copy{text-align:center;color:#456D6C;font-size:.72rem;padding-top:26px;
     border-top:1px solid rgba(255,255,255,.12);letter-spacing:.08em}
 
   /* ══ 画面幅への対応 ═══════════════════════════════════
@@ -206,7 +217,7 @@
     .philo .cols{max-width:100%}
     .foot-grid{grid-template-columns:1.4fr 1fr;gap:36px}
     .works .list{gap:44px 34px}
-    .pgrid2{grid-template-columns:1fr 208px;gap:36px}
+    .pgrid2{gap:36px}
   }
   /* iPad 縦：1カラムに畳む。メニューは消さない */
   @media(max-width:860px){
@@ -349,13 +360,6 @@
       <p class="en-line">Architecture to tend &amp; love.</p>
     </div>
 
-    <!-- ▼▼ トップ画像の差し込み口 ▼▼ ────────────────────────
-         images/ フォルダに写真を入れて、下の src を差し替えてください。
-         推奨: 縦長（3:4くらい）。銭湯・湯気・手入れの風景・自邸などが◎ -->
-    <figure class="hero-figure">
-      <img src="images/brand/hero-drawing.svg" alt="断面のドローイング（仮・ご自身の線画に差し替え予定）">
-    </figure>
-    <!-- ▲▲ ここまで ▲▲ ─────────────────────────────────── -->
   </div>
 </div>
 
@@ -385,70 +389,6 @@
           <p>銭湯の上の一室を、自分の手で少しずつ。設計者が住み手になり、日々世話をしながら暮らす実験住宅。すべての出発点。</p>
         </div>
         <span class="st">進行中 ・ 自邸</span>
-      </a>
-      <a class="item" href="works/kide.html">
-        <div class="plate"><img src="images/works/kide/hero.JPG" alt="KIDE"></div>
-        <div class="names">
-          <h3>KIDE　<span class="enname">Outdoor Timber Stage, Finland</span></h3>
-          <p>フィンランド・クフモの屋外木造ステージ。Aalto University Wood Program で設計・施工。Architizer A+Awards Popular Winner、ArchDaily 掲載。</p>
-        </div>
-        <span class="st">Architecture ・ 2024</span>
-      </a>
-      <a class="item" href="works/inoue-house.html">
-        <div class="plate"><img src="images/works/inoue-house/_ph-hero.svg" alt="井上さんの家"></div>
-        <div class="names">
-          <h3>井上さんの家　<span class="enname">Inoue House</span></h3>
-          <p>住まいを引き継ぎ、手を入れて住み続けるための改修。</p>
-        </div>
-        <span class="st">進行中 ・ 住宅</span>
-      </a>
-      <a class="item" href="works/rooftop-hut.html">
-        <div class="plate"><img src="images/works/rooftop-hut/_ph-hero.svg" alt="Rooftop Hut"></div>
-        <div class="names">
-          <h3>Rooftop Hut</h3>
-          <p>集合住宅の屋上に建てた、水袋を入れた実験小屋。</p>
-        </div>
-        <span class="st">実験小屋</span>
-      </a>
-      <a class="item" href="works/itsukushima-folly.html">
-        <div class="plate"><img src="images/works/itsukushima-folly/hero.JPG" alt="厳島神社のフォリー"></div>
-        <div class="names">
-          <h3>厳島神社のフォリー　<span class="enname">Folly at Itsukushima</span></h3>
-          <p>大鳥居の改修のとき、一日だけ展示したフォリー。牡蠣殻の土壁のなかで、波の音を聞く。</p>
-        </div>
-        <span class="st">フォリー</span>
-      </a>
-      <a class="item" href="works/karan.html">
-        <div class="plate"><img src="images/works/karan/hero.jpg" alt="Karan Products"></div>
-        <div class="names">
-          <h3>Karan Products　<span class="enname">Products from bathhouse salvage</span></h3>
-          <p>解体される銭湯の木材・タイル・金具を再生し、日常の道具へ。銭湯素材の持つ時間の重なりを、新しい形で伝えます。</p>
-        </div>
-        <span class="st">進行中 ・ プロダクト</span>
-      </a>
-            <a class="item" href="works/masters-lodge.html">
-        <div class="plate"><img src="images/works/masters-lodge/hero.jpg?v=2" alt="Master&#39;s Lodge"></div>
-        <div class="names">
-          <h3>Master&#39;s Lodge</h3>
-          <p>ケンブリッジ大学の学寮長「マスター」のための建物の計画案。学寮長の暮らしと学生の日常を、二重らせんのように絡める。</p>
-        </div>
-        <span class="st">自主計画</span>
-      </a>
-      <a class="item" href="works/wooden-bridge-reconnect.html">
-        <div class="plate"><img src="images/works/wooden-bridge-reconnect/hero.jpg" alt="Wooden Bridge Reconnect"></div>
-        <div class="names">
-          <h3>Wooden Bridge Reconnect</h3>
-          <p>浅草の吾妻橋を、もう一度未来へつなげていくための表皮の提案。</p>
-        </div>
-        <span class="st">Competition</span>
-      </a>
-      <a class="item" href="works/recycle-station.html">
-        <div class="plate"><img src="images/works/recycle-station/hero.jpg" alt="Recycle Station"></div>
-        <div class="names">
-          <h3>Recycle Station</h3>
-          <p>生活のなかで出るゴミを再利用し、空間化する。新宿を敷地にした、学生アイデアコンペへの提案。</p>
-        </div>
-        <span class="st">Competition</span>
       </a>
       <!-- WORKS:end -->
     
@@ -482,14 +422,10 @@
       <div class="pgrid2">
         <div class="tl">
           <div class="tl-item"><span class="tl-year">2000</span><span class="tl-desc">東京・杉並生まれ。<br>家業は銭湯「江古田湯」</span></div>
-          <div class="tl-item"><span class="tl-year">2023–24</span><span class="tl-desc">Aalto University Wood Program 修了<br>（フィンランド・ヘルシンキ）</span></div>
+          <div class="tl-item"><span class="tl-year">2023–24</span><span class="tl-desc">Aalto University Wood Program<br>（フィンランド・ヘルシンキ）</span></div>
           <div class="tl-item"><span class="tl-year">2026</span><span class="tl-desc">日本大学大学院 理工学研究科<br>海洋建築工学専攻 修了</span></div>
           <div class="tl-item"><span class="tl-year">2026–</span><span class="tl-desc">隈研吾建築都市設計事務所 入社<br>同年、ユエンデザインスタジオ設立</span></div>
         </div>
-        <figure class="pphoto">
-          <img src="images/brand/portrait.svg" alt="法橋礼歩（仮画像・写真に差し替え予定）">
-          <figcaption>Portrait</figcaption>
-        </figure>
       </div>
 
       <hr class="pdiv">
@@ -505,9 +441,9 @@
       <div class="pbox">
         <div>
           <strong>Contact</strong>
-          <p>ご依頼・ご相談・取材・コラボレーションなど、お気軽にお問い合わせください。まずは15分、お話を伺うところから。</p>
+          <p>ご依頼・ご相談・取材・コラボレーションなど、気になる方は、お気軽にメールでお問い合わせください。</p>
         </div>
-        <p class="pboxlink"><a href="#contact">相談について →</a></p>
+        <p class="pboxlink"><a href="contact.html">お問い合わせ →</a></p>
       </div>
     </div>
   </div>
@@ -542,7 +478,6 @@
         <div class="yfoot-sns">
           <a href="https://note.com/orehokkyo" target="_blank" rel="noopener" aria-label="note" title="note"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22" aria-hidden="true"><path d="M17.5 0h-11C5.1 0 4 1.1 4 2.4v19.2C4 22.9 5.1 24 6.5 24h11c1.4 0 2.5-1.1 2.5-2.4V2.4C20 1.1 18.9 0 17.5 0zM7 6h10v1.5H7V6zm0 3.5h10V11H7V9.5zm0 3.5h7v1.5H7V13z"/></svg></a>
           <a href="https://www.instagram.com/yuen_designstudio/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8 0 3.2 0 3.6-.1 4.8-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1-3.2 0-3.6 0-4.8-.1-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12c0-3.2 0-3.6.1-4.8C2.4 3.9 4 2.3 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0-2.2C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12c0 3.3 0 3.7.1 4.9.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24c3.3 0 3.7 0 4.9-.1 4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9 0-3.3 0-3.7-.1-4.9C23.7 2.7 21.3.3 16.9.1 15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4A6.2 6.2 0 0 0 12 5.8zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg></a>
-          <a href="#" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg></a>
         </div>
       </div>
     </div>
