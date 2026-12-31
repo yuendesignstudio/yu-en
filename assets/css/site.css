@@ -1866,3 +1866,6 @@ body.is-fullpage {
   .work-card  { height: 58vh; min-height: 340px; }
   .work-overlay { padding: 1.4rem 1.5rem; }
 }
+
+/* お問い合わせの同意欄の下（2026-12-31） */
+.privacy-note{ margin:-.4rem 0 1.6rem; font-size:.78rem; line-height:1.9; color:#456D6C; }
